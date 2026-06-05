@@ -1,0 +1,12 @@
+:root {
+    --bs-primary: #1565C0;
+    --bs-primary-rgb: 21, 101, 192;
+}
+body { background: #f0f2f8; }
+.stat-card { border-left: 4px solid #1565C0; border-radius: 10px; }
+.btn-primary { background-color: #1565C0 !important; border-color: #1565C0 !important; }
+.btn-primary:hover { background-color: #0D47A1 !important; border-color: #0D47A1 !important; }
+.btn-outline-primary { color: #1565C0 !important; border-color: #1565C0 !important; }
+.btn-outline-primary:hover { background-color: #1565C0 !important; color: #fff !important; }
+.text-primary { color: #1565C0 !important; }
+.bg-primary { background-color: #1565C0 !important; }
